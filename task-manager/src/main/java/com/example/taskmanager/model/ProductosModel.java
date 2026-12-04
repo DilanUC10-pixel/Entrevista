@@ -3,6 +3,8 @@ package com.example.taskmanager.model;
 import jakarta.persistence.*;
 import lombok.Data;
 
+import java.math.BigDecimal;
+
 @Entity
 @Table (name = "producto")
 @Data
@@ -20,7 +22,7 @@ public class ProductosModel {
     private String descripcion;
 
     @Column(name = "precio")
-    private Double precio;
+    private BigDecimal precio;
 
     @Column(name = "cantidad")
     private Integer cantidad;

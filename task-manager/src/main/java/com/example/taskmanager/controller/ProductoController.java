@@ -1,4 +1,4 @@
-package com.example.taskmanager.conroller;
+package com.example.taskmanager.controller;
 
 import com.example.taskmanager.dto.ApiResponse;
 import com.example.taskmanager.model.ProductosModel;
@@ -31,12 +31,12 @@ public class ProductoController {
 
     @PutMapping("/{id}")
     public ResponseEntity<ApiResponse<?>> actualizar(@PathVariable Integer id, @RequestBody ProductosModel producto) {
-        return ResponseEntity.ok(new ApiResponse<>(true, "Actualixzado", service.actualizar(id, producto)));
+        return ResponseEntity.ok(new ApiResponse<>(true, "producto actualizado", service.actualizar(id, producto)));
     }
 
     @DeleteMapping("/{id}")
     public ResponseEntity<ApiResponse<?>> eliminar(@PathVariable Integer id) {
         service.eliminar(id);
-        return ResponseEntity.ok(new ApiResponse<>(true, "MSG10", null));
+        return ResponseEntity.ok(new ApiResponse<>(true, "Producto eliminado", null));
     }
 }

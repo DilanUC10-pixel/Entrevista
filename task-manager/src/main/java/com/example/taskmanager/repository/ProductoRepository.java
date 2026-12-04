@@ -9,6 +9,4 @@ import java.util.Optional;
 
 @Repository
 public interface ProductoRepository extends JpaRepository<ProductosModel, Integer> {
-    Optional<ProductosModel> findById(Integer IDPRODUCTO);
-
 }
