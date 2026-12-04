@@ -15,7 +15,7 @@
     <artifactId>task-manager</artifactId>
     <version>1.0.0</version>
     <name>task-manager</name>
-    <description>Ejercicio Spring Boot - Gestion de Tareas</description>
+    <description>Ejercicio Spring Boot - Gestion de Productos</description>
 
     <properties>
         <java.version>21</java.version>
@@ -52,6 +52,12 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <scope>provided</scope>
+        </dependency>
+
+        <!-- DEPENDENCIA PARA ENCRIPCIÓN DE CONTRASEÑAS -->
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-crypto</artifactId>
         </dependency>
     </dependencies>
 
